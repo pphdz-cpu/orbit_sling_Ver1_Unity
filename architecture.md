@@ -20,7 +20,7 @@
 
 **The Fail State:** The goal is to swing from planet to planet to get as high as possible without crashing into floating asteroids or falling off the bottom of the screen.
 
-## III. Unity Technical Architecture
+## III. Unity Technical Architecture & Asset Pipeline
 
 **Engine:** Unity 2D Core.
 
@@ -29,6 +29,8 @@
 **Physics:** Native Unity Rigidbody2D and DistanceJoint2D / HingeJoint2D for the tethering mechanics.
 
 **Camera:** Orthographic, continuously moving upward on the Y-axis.
+
+**Asset Strategy (CRITICAL):** The human developer will be downloading high-quality visuals, particle systems, and prefabs from the Unity Asset Store later. Do NOT attempt to over-engineer visual effects or complex animations right now. Build the C# logic to be modular and rely entirely on the basic placeholder sprites provided in Assets/Sprites/. Ensure scripts can easily be attached to new prefabs later.
 
 ## IV. Core Scripts to Scaffold
 
@@ -49,11 +51,3 @@ The game features an endless, procedurally generated mode where the environment 
 **Level 3: Crumbling Moons (3,000 - 6,000 Points):** Introduces unstable anchors. When you tether to a Crumbling Moon, a 1.5-second timer starts.
 
 **Level 4: The Event Horizon (6,000+ Points):** Introduces passive gravity wells.
-
-## VI. Visuals & Art Style
-
-**Background:** A beautiful, deep cosmic void with twinkling stars.
-
-**Aesthetic:** Modern flat vector art with clean lines and a dark background to make the glowing elements pop.
-
-**Effects:** A bright, glowing energy tether connects the comet to the planets.
